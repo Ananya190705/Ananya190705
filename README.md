@@ -98,9 +98,12 @@ I'm a Computer Science Engineering student interested in building practical soft
 </tr>
 </table>
 
-###  Currently Building — ResearchLens
+**ResearchLens – AI-Powered Research Analysis** | MERN Stack, Python, AI/LLM Integration | 2026
 
-An AI-powered research paper analysis platform that compares papers and extracts methodologies, algorithms, datasets, performance metrics, findings and research gaps.
+- Developed a full-stack web application to upload, explore, analyze, and compare research papers.
+- Integrated AI/LLM-based processing to extract key research information, including algorithms, methodologies, features, and reported performance metrics.
+- Implemented PDF text extraction and preprocessing using Python-based AI services.
+- Built paper comparison capabilities to highlight differences in methodologies, findings, and research gaps.
 
 <img src="https://img.shields.io/badge/Status-In%20Development-orange?style=flat-square"/>
 <img src="https://img.shields.io/badge/Stack-MERN-61DAFB?style=flat-square"/>
