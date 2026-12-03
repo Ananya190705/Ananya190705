@@ -1,5 +1,4 @@
 
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:667EEA,50:764BA2,100:00C9FF&height=220&section=header&text=Ananya%20G&fontSize=65&fontColor=ffffff&fontAlignY=38&desc=Developer%20%7C%20Learner%20%7C%20Problem%20Solver&descAlignY=60&descSize=18&animation=fadeIn" width="100%"/>
@@ -21,18 +20,15 @@
 
 ---
 
-
----
-
 ## ✦ About Me
 
 I'm a Computer Science Engineering student interested in building practical software solutions and creating meaningful digital experiences.
 
--  Computer Science Engineering | Class of 2027
--  Interested in Full Stack Development
--  Exploring Backend Development, DevOps and AI
--  Learning Data Structures and Algorithms
--  Always curious to explore new technologies
+- 🎓 Computer Science Engineering | Class of 2027
+- 💻 Interested in Full Stack Development
+- 🚀 Exploring Backend Development, DevOps and AI
+- 📚 Learning Data Structures and Algorithms
+- 🌱 Always curious to explore new technologies
 
 ---
 
@@ -68,55 +64,60 @@ I'm a Computer Science Engineering student interested in building practical soft
 
 <table>
 <tr>
-<td width="50%">
-<h3> PRISM</h3>
+<td width="50%" valign="top">
+<h3>🏠 PRISM</h3>
 <b>Hostel Complaint Management</b>
 <p>A centralized platform to streamline hostel complaint registration, tracking and resolution.</p>
 <img src="https://img.shields.io/badge/MERN-Stack-61DAFB?style=flat-square"/>
 </td>
-<td width="50%">
-<h3> MentorSync</h3>
+
+<td width="50%" valign="top">
+<h3>🎓 MentorSync</h3>
 <b>Mentorship Management Platform</b>
 <p>Connects mentors and mentees, tracks progress and enables parent communication when needed.</p>
 <img src="https://img.shields.io/badge/JWT-Authentication-black?style=flat-square"/>
 <img src="https://img.shields.io/badge/NodeMailer-Integration-green?style=flat-square"/>
 </td>
 </tr>
+
 <tr>
-<td width="50%">
-<h3> VendorSphere</h3>
+<td width="50%" valign="top">
+<h3>📦 VendorSphere</h3>
 <b>Smart Procurement & Vendor Management</b>
 <p>A platform designed to organize vendor information and simplify procurement workflows.</p>
 <img src="https://img.shields.io/badge/React-TypeScript-blue?style=flat-square"/>
 </td>
-<td width="50%">
-<h3> Movie Explorer</h3>
+
+<td width="50%" valign="top">
+<h3>🎬 Movie Explorer</h3>
 <b>Movie Discovery Application</b>
 <p>An interactive application for exploring and discovering movie information.</p>
 <img src="https://img.shields.io/badge/MERN-Stack-61DAFB?style=flat-square"/>
 </td>
 </tr>
-</table>
 
+<tr>
+<td width="50%" valign="top">
+<h3>🔬 ResearchLens</h3>
+<b>AI-Powered Research Paper Analysis</b>
+<p>An AI-powered platform to upload, analyze and compare research papers, extract key information and identify research gaps.</p>
+
+<ul>
+<li>PDF text extraction and preprocessing</li>
+<li>AI-powered methodology and algorithm extraction</li>
+<li>Research paper comparison and analysis</li>
+</ul>
+
+<img src="https://img.shields.io/badge/Status-Completed-2ea44f?style=flat-square"/>
+<img src="https://img.shields.io/badge/Stack-MERN-blue?style=flat-square"/>
+<img src="https://img.shields.io/badge/AI-LLM-purple?style=flat-square"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square"/>
+</td>
 
 <td width="50%" valign="top">
-  <h3>ResearchLens</h3>
-  <strong>AI-Powered Research Paper Analysis</strong>
-  <p>
-    An AI-powered platform to upload, analyze and compare
-    research papers, extract key information and identify
-    research gaps.
-  </p>
-  <ul>
-    <li>PDF text extraction and preprocessing</li>
-    <li>AI-powered methodology and algorithm extraction</li>
-    <li>Research paper comparison and analysis</li>
-  </ul>
-  <img src="https://img.shields.io/badge/Status-Completed-2ea44f" />
-  <img src="https://img.shields.io/badge/Stack-MERN-blue" />
-  <img src="https://img.shields.io/badge/AI-LLM-purple" />
-  <img src="https://img.shields.io/badge/Python-3776AB" />
 </td>
+</tr>
+</table>
 
 ---
 
@@ -134,9 +135,13 @@ I'm a Computer Science Engineering student interested in building practical soft
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/Ananya190705)
+<a href="https://github.com/Ananya190705">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+</a>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
+<a href="https://linkedin.com/in/Ananya190705">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
 
 **Curious by nature. Building with purpose. Growing through code.**
 
